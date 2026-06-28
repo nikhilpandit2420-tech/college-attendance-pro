@@ -1,0 +1,12 @@
+{
+  "admin": {
+    "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "role": "admin",
+    "name": "Administrator"
+  },
+  "nikhil bharadwaj": {
+    "password": "e0d67bf123f53ede0d6048b29e85830f8543e7b0e7baf66e5be4431e5ee1ba9f",
+    "role": "faculty",
+    "name": "nikhil bharadwaj"
+  }
+}
